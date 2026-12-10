@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: lkf-saa-showcase
+    runtime: static
+    buildCommand: echo "Static HTML; no dependencies"
+    staticPublishPath: ./site
+    autoDeployTrigger: "off"
